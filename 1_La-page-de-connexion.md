@@ -5,4 +5,4 @@ compte. Cette page doit intégrer :
 - Un lien vers une page de création de compte 
  
 ## Voici le cas d'usage suite à la demande du client :
-![alt text](https://github.com/acapolungo/adriencapolungo_10_28012022/images/1_connection.jpg)
+![alt text](https://github.com/acapolungo/adriencapolungo_10_28012022/blob/main/images/1_connection.jpg)
