@@ -66,6 +66,14 @@ Alors j'arrive sur la page Calendrier avec touts les événements listés.
 
 Alors mes messages non lus apparaissent dans la notifications avec l’icône mail avec la notification ou dans menu gauche (sidebar) Et sous la section utilisateur avec numéro à coté de l’icône.
 
+**8. En tant qu’utilisateur je veux voir tout mes messages :**
+
+Étant sur la page principale, tableau de bord.
+
+je clique sur la notifications avec l’icône mail avec la notification ou dans menu gauche (sidebar) ou sous la section utilisateur avec numéro à coté de l’icône.
+
+Alors j'arrive sur la page "Messagerie" avec toutes mes conversations.
+
 
 
 
