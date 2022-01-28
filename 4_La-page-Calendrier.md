@@ -50,9 +50,9 @@ Alors je suis de retour sur la page Calendrier, et l'événement apparait à la 
 
 Et je peux voir le détail du rendez-vous à droite.
 
-6. En tant qu'utilisateur, je veux supprimer un évènement :
+**6. En tant qu'utilisateur, je veux supprimer un évènement :**
 
-Etant sur la page Calendrier
+Étant sur la page Calendrier
 
 Quand je clique sur l’icône poubelle d'un événement listé à droite, j’ai une fenêtre de confirmation qui apparait, je la valide.
 
