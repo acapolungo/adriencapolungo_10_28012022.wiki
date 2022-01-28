@@ -21,3 +21,39 @@ La page affichera :
 Alors tous mes évènements s'afficher dans le calendrier.
 
 Et je peux voir la liste à droite des rendez vous du mois.
+
+**2. En tant qu'utilisateur, je veux voir des événements spécifiques :**
+
+Étant sur la page Calendrier
+
+Quand je clique sur les flèches suivant ou précédent à droite du calendrier.
+
+Alors je peux parcourir les mois et consulter mes rendez-vous. 
+
+Et je peux consulter la liste à droite des rendez vous plus en détail à droite.
+
+**4. En tant qu'utilisateur, je veux accéder à un événement :**
+
+Étant sur la page Calendrier
+
+Quand je clique sur le bouton «Ajouter un événement»
+
+Alors une modale s'ouvre avec un formulaire pour ajouter un événement avec un bouton de validation.
+
+**5. En tant qu'utilisateur, je veux inviter un contact à un d’événement :**
+
+Étant sur la modale création d'événement
+
+Quand je remplis les champs obligatoires du formulaire, j'ajoute les adresses mails / identifiants d’un Bénévole ou d’un étudiant à inviter dans le champ "Invitations" et je le valide.
+
+Alors je suis de retour sur la page Calendrier, et l'événement apparait à la date prévue sur le calendrier.
+
+Et je peux voir le détail du rendez-vous à droite.
+
+6. En tant qu'utilisateur, je veux supprimer un évènement :
+
+Etant sur la page Calendrier
+
+Quand je clique sur l’icône poubelle d'un événement listé à droite, j’ai une fenêtre de confirmation qui apparait, je la valide.
+
+Alors je suis de retour sur le calendrier et l'événement a disparu sur le calendrier et sur la liste.
