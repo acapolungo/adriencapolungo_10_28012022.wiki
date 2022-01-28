@@ -52,7 +52,7 @@ Alors j'arrive sur un formulaire avec un champ pour rentrer son E-mail et je val
 
 Quand je remplis correctement les champs et que je clique sur le bouton de validation.
 
-Alors je vois sur sur l’écran que le changement de mot de passe a bien été pris en compte, je je suis redirigé vers la page de connexion.
+Alors je vois sur sur l’écran que le changement de mot de passe a bien été pris en compte, et je suis redirigé vers la page de connexion.
 
 
 
