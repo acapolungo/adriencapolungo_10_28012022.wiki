@@ -1,8 +1,8 @@
 ## Demande du client :
 L’interface de cette page doit permettre de créer des tâches pour soi-même ou 
 pour un autre utilisateur.  
-● L’élève ne peut créer des tâches que pour lui-même. 
-● Le bénévole peut créer des tâches pour les élèves qu’il suit.
+* L’élève ne peut créer des tâches que pour lui-même. 
+* Le bénévole peut créer des tâches pour les élèves qu’il suit.
  
 ## Diagrammes de cas d’usage :
 ![alt text](https://github.com/acapolungo/adriencapolungo_10_28012022/blob/main/images/5_Mes-taches.jpg)
