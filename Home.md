@@ -13,4 +13,4 @@ Pour faciliter les interactions et la communication, Learn@Home souhaite créer 
 5.  Une page de gestion des tâches
 
 La maquette du projet :
-[Page de la maquette rélisée sur Figma](https://www.figma.com/file/BjxFG9KC2XXp6HH26GoRf4/Learn%40home?node-id=0%3A1)
+[Page de la maquette réalisée sur Figma](https://www.figma.com/file/BjxFG9KC2XXp6HH26GoRf4/Learn%40home?node-id=0%3A1)
