@@ -10,12 +10,6 @@ Ci-dessous une esquisse des attentes de Learn@Home pour cette page. D’autres
 - Un indicateur permettant de visualiser si un message a été lu ou non. 
 - L’horodatage des messages 
  
-La page affichera : 
-- Un récapitulatif des tâches (to-do list) issu de la page de gestion des tâches 
-(5.) 
-- la liste des événements prochains, issue de la page calendrier (4.) 
-- Un compteur de messages non lus. 
- 
 ## Diagrammes de cas d’usage :
 ![alt text](https://github.com/acapolungo/adriencapolungo_10_28012022/blob/main/images/3_Messagerie.jpg)
 
