@@ -21,6 +21,8 @@ Ci-dessous une esquisse des attentes de Learn@Home pour cette page. D’autres
 
 Alors tous mes contacts s'affichent en liste sous Chats récents.
 
+Et je peux voir la photos du contact à coté des messages.
+
 **2. En tant qu'utilisateur, je veux accéder à une conversation spécifique :**
 
 Étant sur la page de messagerie
