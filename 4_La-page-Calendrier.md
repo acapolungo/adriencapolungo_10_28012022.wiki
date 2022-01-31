@@ -18,7 +18,7 @@ La page affichera :
 
 Étant sur la page Calendrier
 
-Alors tous mes évènements s'afficher dans le calendrier.
+Alors tous mes évènements s'affichent dans le calendrier.
 
 Et je peux voir la liste à droite des rendez vous du mois.
 
