@@ -23,3 +23,9 @@ Documentation :
 [Calendrier](https://github.com/acapolungo/adriencapolungo_10_28012022/wiki/4_La-page-Calendrier)
 
 [Tâches](https://github.com/acapolungo/adriencapolungo_10_28012022/wiki/5_La-page-des-T%C3%A2ches)
+
+### Maquette réalisée sur Figma :
+[Maquette du projet](https://www.figma.com/file/BjxFG9KC2XXp6HH26GoRf4/Learn%40home?node-id=0%3A1)
+
+### (Kanban) avec les prinpales tâches à réaliser.
+[Kanban du projet](https://github.com/acapolungo/adriencapolungo_10_28012022/projects/1)
