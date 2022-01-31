@@ -26,7 +26,7 @@ Et je peux voir que la tache la plus urgente assignée est en haut.
 
 Étant donné que je suis sur la page principale.
 
-Quand je clique sur le bouton "Tâches" dans le menu gauche (sidebar) ou sur le bouton "Toutes les tâches" en dessous de la section utilisateur.
+Quand je clique sur le bouton "Tâches" dans le menu gauche (sidebar) ou sur le bouton "Voir toutes mes tâches" en dessous de la section utilisateur.
 
 Alors j'arrive sur la page "Mes tâches" je vois les tâches qu’il me reste à réaliser.
 
@@ -34,7 +34,7 @@ Alors j'arrive sur la page "Mes tâches" je vois les tâches qu’il me reste à
 
 Étant donné que je suis sur la page principale.
 
-Alors les prochaines tâches apparaissent à gauche dans la section "Liste des tâches".
+Alors les prochaines tâches apparaissent à gauche dans la section "Mes tâches".
 
 Et je peux voir que la tache la plus urgente assignée est en haut.
 
@@ -46,17 +46,17 @@ Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche (sidebar)
 
 Alors j'arrive sur la page des Tâches à réaliser par l'élève.
 
-**5. En tant qu’utilisateur je veux voir mes prochains évènement :**
+**5. En tant qu’utilisateur je veux voir mes prochains évènements :**
 
 Étant sur la page principale, tableau de bord.
 
 Alors mes prochaine évènements apparaissent à droite de l'écran dans la section "Mes prochains évènements".
 
-**6. En tant qu’utilisateur, je veux voir Toutes mes prochains évènements :**
+**6. En tant qu’utilisateur, je veux voir Tout mes prochains évènements :**
 
 Étant sur la page principale, tableau de bord.
 
-Quand je clique sur le bouton "Calendrier" dans menu gauche (sidebar) ou sur le bouton "Tout les évènements" en dessous de la section utilisateur.
+Quand je clique sur le bouton "Calendrier" dans menu gauche (sidebar) ou sur le bouton "Voir Tout mes évènements" en dessous de la section utilisateur.
 
 Alors j'arrive sur la page Calendrier avec touts les événements listés.
 
