@@ -18,7 +18,7 @@ La page affichera :
 
 Étant sur la page principale, tableau de bord.
 
-Alors mes prochaines tâches apparaissent au centre à gauche de l'écran dans la section "Liste des tâches".
+Alors le récapitulatif des tâches apparait au centre à gauche de l'écran dans la section "Mes tâches".
 
 Et je peux voir que la tache la plus urgente assignée est en haut.
 
