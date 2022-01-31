@@ -56,7 +56,7 @@ Alors mes prochaine évènements apparaissent à droite de l'écran dans la sect
 
 Étant sur la page principale, tableau de bord.
 
-Quand je clique sur le bouton "Calendrier" dans menu gauche (sidebar) ou sur le bouton "Voir Tout mes évènements" en dessous de la section utilisateur.
+Quand je clique sur le bouton "Calendrier" dans menu gauche (sidebar) ou sur le bouton "Voir tout mes évènements" en dessous de la section utilisateur.
 
 Alors j'arrive sur la page Calendrier avec touts les événements listés.
 
