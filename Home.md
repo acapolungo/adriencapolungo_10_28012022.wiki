@@ -14,9 +14,7 @@ Comme demandé j'ai complété la colonne ”ANALYZE” avec les principales tâ
 
 Documentation :
 [Connexion](https://github.com/acapolungo/adriencapolungo_10_28012022/wiki/1_La-page-de-connexion)
-
 [Tableau de bord](https://github.com/acapolungo/adriencapolungo_10_28012022/wiki/2_La-page-tableau-de-bord)
-
 [Messagerie](https://github.com/acapolungo/adriencapolungo_10_28012022/wiki/3_La-page-de-messagerie)
 [Calendrier](https://github.com/acapolungo/adriencapolungo_10_28012022/wiki/4_La-page-Calendrier)
 [Tâches](https://github.com/acapolungo/adriencapolungo_10_28012022/wiki/5_La-page-des-T%C3%A2ches)
