@@ -20,13 +20,13 @@ Alors j'arrive sur un formulaire d’enregistrement, qui me demande de cocher si
 
 **2. En tant que bénévole,  je veux m'inscrire pour accéder au site :**
 
-Étant donné que je suis sur un formulaire d’enregistrement.Quand je coche la case En tant que bénévole et je remplis correctement les champs puis je valide.
+Étant donné que je suis sur un formulaire d’enregistrement. Quand je clique sur le bouton En tant que bénévole et je remplis correctement les champs puis je valide.
 
 Alors je vois sur mon écran que mon inscription a bien été prise en compte, et je reçois un mail me confirmant mon inscription en tant que bénévole sur la plateforme.
 
 **3. En tant qu’élève,  je veux m'inscrire pour accéder au site :**
 
-Étant donné que je suis sur un formulaire d’enregistrement.Quand je coche la case En tant qu’élève et que je remplis correctement les champs puis je valide.
+Étant donné que je suis sur un formulaire d’enregistrement. je clique sur le bouton En tant qu’élève et que je remplis correctement les champs puis je valide.
 
 Alors je vois sur mon écran que mon inscription a bien été prise en compte, et je reçois un mail me confirmant mon inscription en tant qu’élève sur la plateforme.
 
