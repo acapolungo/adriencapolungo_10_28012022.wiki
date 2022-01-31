@@ -42,7 +42,7 @@ Et je peux voir que la tache la plus urgente assignée est en haut.
 
 Étant donné que je suis sur la page principale.
 
-Quand je clique sur le bouton «Toutes les tâches» ou dans menu gauche (sidebar) sur le bouton "Toutes les tâches".
+Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche (sidebar) sur le bouton "Tâches".
 
 Alors j'arrive sur la page des Tâches à réaliser par l'élève.
 
