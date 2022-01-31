@@ -29,7 +29,7 @@ Et je peux voir la photos du contact à coté des messages.
 
 Quand je clique sur un de mes contacts
 
-Alors on peut voir tout l'historique des messages. Et je peux savoir si un message est lu par une petite icône validé en vert. 
+Alors on peut voir tout l'historique des messages.
 
 **3. En tant qu'utilisateur, je veux envoyer un message :**
 
@@ -38,6 +38,8 @@ Alors on peut voir tout l'historique des messages. Et je peux savoir si un messa
 Quand je remplis le champ «Tapez votre message» et que je clique sur l’icône fléché de validation.
 
 Alors le message est envoyé et il s'ajoute à l'historique des messages.
+
+Et je peux savoir si un message est lu par une petite icône validé en vert. 
 
 **4. En tant qu'utilisateur, j’accède au formulaire de contact**
 
