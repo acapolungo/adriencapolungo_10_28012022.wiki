@@ -29,7 +29,7 @@ Et je peux voir la photos du contact à coté des messages.
 
 Quand je clique sur un de mes contacts
 
-Alors on peut voir tout l'historique des messages. Et une zone de recherche permet de retrouver un mot clé dans un message.
+Alors on peut voir tout l'historique des messages. Et je peux savoir si un message est lu par une petite icône validé en vert. 
 
 **3. En tant qu'utilisateur, je veux envoyer un message :**
 
