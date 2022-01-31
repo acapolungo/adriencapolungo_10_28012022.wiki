@@ -23,13 +23,15 @@ Alors tous mes contacts s'affichent en liste sous Chats récents.
 
 Et je peux voir la photos du contact à coté des messages.
 
-**2. En tant qu'utilisateur, je veux accéder à une conversation spécifique :**
+**2. En tant qu'utilisateur, je veux accéder à une conversation :**
 
 Étant sur la page de messagerie
 
 Quand je clique sur un de mes contacts
 
 Alors on peut voir tout l'historique des messages.
+
+Et un horodatage des messages apparait au dessus.
 
 **3. En tant qu'utilisateur, je veux envoyer un message :**
 
