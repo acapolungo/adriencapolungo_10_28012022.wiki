@@ -42,7 +42,7 @@ Alors j'arrive sur un formulaire avec un champ pour rentrer son E-mail et je val
 
 **5. En tant qu'utilisateur, je clique sur le lien pour modifier mon mot de passe :**
 
-Étant donné  que j'ai cliqué reu par mail, je suis arrivé devant un formulaire avec deux champs «Changer le mot de passe", "Confirmer le mot de passe".
+Étant donné que j'ai cliqué sur le mail, je suis arrivé devant un champs de formulaire «Changer le mot de passe", "Confirmer le mot de passe".
 
 Quand je remplis correctement les champs et que je valide.
 
