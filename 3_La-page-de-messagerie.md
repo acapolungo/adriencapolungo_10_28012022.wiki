@@ -27,21 +27,17 @@ Et je peux voir la photos du contact à coté des messages.
 
 Étant sur la page de messagerie
 
-Quand je clique sur un de mes contacts
+Quand je clique sur un contact
 
-Alors on peut voir tout l'historique des messages.
-
-Et un horodatage des messages apparait au dessus.
+Alors on peut voir l'historique des messages et un horodatage apparait au dessus.
 
 **3. En tant qu'utilisateur, je veux envoyer un message :**
 
 Étant sur une conversation
 
-Quand je remplis le champ «Tapez votre message» et que je clique sur l’icône fléché de validation.
+Quand je remplis le champ «Tapez votre message» et que je valide par l’icône fléché.
 
-Alors le message est envoyé et il s'ajoute à l'historique des messages.
-
-Et je peux savoir si un message est lu par un icône vert validation. 
+Alors le message est envoyé et je peux savoir si le message est lu par un icône vert à sa droite. 
 
 **4. En tant qu'utilisateur, j’accède au formulaire de contact**
 
