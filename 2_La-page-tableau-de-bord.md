@@ -18,7 +18,7 @@ La page affichera :
 
 Étant sur la page principale.
 
-Alors le récapitulatif des tâches apparait dans la section "Mes tâches".
+Alors la liste des tâches apparait dans la section "Mes tâches".
 
 Et je peux voir que la tache la plus urgente assignée est en haut.
 
