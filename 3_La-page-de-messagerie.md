@@ -13,7 +13,7 @@ Ci-dessous une esquisse des attentes de Learn@Home pour cette page. D’autres
 ## Diagrammes de cas d’usage :
 ![alt text](https://github.com/acapolungo/adriencapolungo_10_28012022/blob/main/images/3_Messagerie.jpg)
 
-## user stories avec critère(s) d’acceptation :
+## User stories avec critère(s) d’acceptation :
 
 **1. En tant qu'utilisateur, je veux voir la liste de mes contacts :**
 
