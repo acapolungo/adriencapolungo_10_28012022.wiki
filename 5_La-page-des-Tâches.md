@@ -47,7 +47,7 @@ Quand je clique sur l’icône poubelle d'une tâche
 
 Alors je supprime cette tâche.
 
-**5. En tant qu'élève, je veux supprimer une tâche :**
+**6. En tant qu'élève, je veux supprimer une tâche :**
 
 Étant sur la page Mes tâches
 
