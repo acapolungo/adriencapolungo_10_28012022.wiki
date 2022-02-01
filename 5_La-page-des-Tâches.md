@@ -39,10 +39,18 @@ Quand je remplis le formulaire correctement, nom date limite et l’identifiant 
 
 Alors la modale se ferme, et la nouvelle tâche apparait pour l’élève sous la section Mes tâches.
 
-**5. En tant qu'utilisateur, je veux supprimer une tâche :**
+**5. En tant que bénévole, je veux supprimer une tâche :**
 
 Étant sur la page Mes tâches
 
-Quand je clique sur l’icône poubelle d'une tâche activée par l’élève ou d’une tâche activée par le bénévole destiné à l’élève et que je confirme
+Quand je clique sur l’icône poubelle d'une tâche
 
-Alors je suis de retour sur la page Mes tâches, et la tâche n’apparait plus dans la liste.
+Alors je supprime cette tâche.
+
+**5. En tant qu'élève, je veux supprimer une tâche :**
+
+Étant sur la page Mes tâches
+
+Quand je clique sur l’icône poubelle d'une tâche personnelle.
+
+Alors je supprime cette tâche.
