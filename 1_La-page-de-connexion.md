@@ -12,11 +12,11 @@ compte. Cette page doit intégrer :
 
 **1. En tant qu'utilisateur, je veux accéder au formulaire pour m’inscrire :**
 
-Étant donné que j'arrive sur la page de connexion, je vois un formulaire de connexion avec deux boutons, "Se connecter" et "Créer son compte".
+Étant donné que j'arrive sur la page de connexion, je vois un formulaire avec deux boutons "Se connecter" et "Créer son compte".
 
-Quand je clique sur le bouton "Se connecter" .
+Quand je clique sur "Se connecter" .
 
-Alors j'arrive sur un formulaire d’enregistrement. Et je peux voir si je suis un élève ou un enseignant bénévole.
+Alors j'arrive sur un formulaire d’enregistrement ou je peux choisir si je suis un élève ou un enseignant bénévole.
 
 **2. En tant qu'utilisateur,  je veux m'inscrire pour accéder au site :**
 
