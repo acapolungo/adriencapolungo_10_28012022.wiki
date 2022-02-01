@@ -16,9 +16,9 @@ La page affichera :
 
 **1. En tant qu’élève, je veux voir mes prochaines tâches à réaliser :**
 
-Étant sur la page principale, tableau de bord.
+Étant sur la page principale.
 
-Alors le récapitulatif des tâches apparait au centre à gauche de l'écran dans la section "Mes tâches".
+Alors le récapitulatif des tâches apparait dans la section "Mes tâches".
 
 Et je peux voir que la tache la plus urgente assignée est en haut.
 
@@ -26,19 +26,11 @@ Et je peux voir que la tache la plus urgente assignée est en haut.
 
 Étant donné que je suis sur la page principale.
 
-Quand je clique sur le bouton "Tâches" dans le menu gauche (sidebar) ou sur le bouton "Voir toutes mes tâches" en dessous de la section utilisateur.
+Quand je clique sur le bouton "Tâches" dans le menu gauche (sidebar) ou sur le bouton "Voir toutes mes tâches".
 
 Alors j'arrive sur la page "Mes tâches" je vois les tâches qu’il me reste à réaliser.
 
-**3. En tant que bénévole, je veux voir les tâches que j'ai attribuées :**
-
-Étant donné que je suis sur la page principale.
-
-Alors les prochaines tâches apparaissent à gauche dans la section "Mes tâches".
-
-Et je peux voir que la tache la plus urgente assignée est en haut.
-
-**4. En tant que bénévole, je veux voir toutes les tâches qui sont en cours de réalisation:**
+**4. En tant qu'utilisateur, je peux voir toutes les tâches qui sont en cours de réalisation:**
 
 Étant donné que je suis sur la page principale.
 
@@ -50,7 +42,7 @@ Alors j'arrive sur la page des Tâches à réaliser par l'élève.
 
 Étant sur la page principale, tableau de bord.
 
-Alors mes prochaine évènements apparaissent à droite de l'écran dans la section "Mes prochains évènements".
+Alors mes prochains évènements apparaissent à droite de l'écran dans la section "Mes prochains évènements".
 
 **6. En tant qu’utilisateur, je veux voir Tout mes prochains évènements :**
 
@@ -72,7 +64,7 @@ Alors mes messages non lus apparaissent dans la notifications avec l’icône ma
 
 je clique sur la notifications avec l’icône mail avec la notification ou dans menu gauche (sidebar) ou l’icône mail.
 
-Alors j'arrive sur la page "Messagerie" et je vois mes conversations.
+Alors je suis dirigé sur la page "Messagerie".
 
 
 
