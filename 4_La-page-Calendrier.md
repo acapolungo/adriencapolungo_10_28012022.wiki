@@ -48,12 +48,10 @@ Quand je remplis les champs obligatoires du formulaire, j'ajoute les adresses ma
 
 Alors je suis de retour sur la page Calendrier, et l'événement apparait à la date prévue sur le calendrier.
 
-Et je peux voir le détail du rendez-vous à droite.
-
 **6. En tant qu'utilisateur, je veux supprimer un évènement :**
 
 Étant sur la page Calendrier
 
 Quand je clique sur l’icône poubelle d'un événement listé à droite, j’ai une fenêtre de confirmation qui apparait, je la valide.
 
-Alors je suis de retour sur le calendrier et l'événement a disparu sur le calendrier et sur la liste.
+Alors je suis de retour sur le calendrier et l'événement a été effacé.
