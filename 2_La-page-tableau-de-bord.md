@@ -48,7 +48,7 @@ Alors j'arrive sur la page Calendrier avec tout mes événements.
 
 Étant sur la page principale
 
-Alors mes messages non lus apparaissent dans une notifications un icône mail le numéro des messages.
+Alors mes messages non lus apparaissent dans une notifications de mail avec la numérotation des messages non lus.
 
 **7. En tant qu’utilisateur je peux voir tout mes messages :**
 
