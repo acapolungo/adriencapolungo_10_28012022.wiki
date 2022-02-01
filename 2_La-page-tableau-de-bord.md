@@ -42,19 +42,19 @@ Alors les évènements apparaissent dans la section "Mes prochains évènements"
 
 Quand je clique sur le bouton "Calendrier" dans menu gauche ou sur le bouton "Voir tout mes évènements".
 
-Alors j'arrive sur la page Calendrier avec touts les événements listés.
+Alors j'arrive sur la page Calendrier avec tout mes événements.
 
 **6. En tant qu’utilisateur je veux voir mes messages non lus :**
 
-Étant sur la page principale, tableau de bord.
+Étant sur la page principale
 
-Alors mes messages non lus apparaissent dans la notifications avec l’icône mail avec son numéro.
+Alors mes messages non lus apparaissent dans une notifications un icône mail le numéro des messages.
 
-**7. En tant qu’utilisateur je veux voir tout mes messages :**
+**7. En tant qu’utilisateur je peux voir tout mes messages :**
 
-Étant sur la page principale, tableau de bord.
+Étant sur la page principale
 
-je clique sur la notifications avec l’icône mail ou sur le menu gauche Messagerie.
+je clique sur la notifications mail ou sur le menu gauche Messagerie.
 
 Alors je suis dirigé sur la page "Messagerie".
 
