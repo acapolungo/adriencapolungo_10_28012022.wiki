@@ -20,9 +20,11 @@ Alors j'arrive sur un formulaire d’enregistrement ou je peux choisir si je sui
 
 **2. En tant qu'utilisateur,  je veux m'inscrire pour accéder au site :**
 
-Étant donné que je suis sur un formulaire d’enregistrement. Quand je clique sur le bouton En tant qu'élève ou en tant que bénévole et je remplis correctement les champs puis je valide.
+Étant donné que je suis sur le formulaire d’enregistrement.
 
-Alors je vois sur mon écran que mon inscription a bien été prise en compte, et je reçois un mail me confirmant mon inscription en tant qu'élève ou bénévole sur la plateforme.
+Quand je clique sur le bouton "En tant qu'élève" ou "En tant que bénévole" et je remplis correctement les champs puis je valide.
+
+Alors je vois sur mon écran que mon inscription a bien été prise en compte, et je reçois un mail me confirmant mon inscription sur la plateforme.
 
 **3. En tant que qu'utilisateur, je veux me connecter pour accéder au site :**
 
