@@ -26,9 +26,9 @@ Alors je vois sur mon écran que mon inscription a bien été prise en compte, e
 
 **3. En tant que qu'utilisateur, je veux me connecter pour accéder au site :**
 
-Étant donné que j'arrive sur la page de connexion, je vois un formulaire de connexion avec deux boutons, "Se connecter" et "Créer son compte") Ainsi qu’un lien "Mot de passe oublié ?"
+Étant donné que j'arrive sur la page de connexion, je vois un formulaire de connexion avec deux boutons, "Se connecter" et "Créer son compte"
 
-Quand je remplis correctement champs du formulaire "identifiant" et "mot de passe".
+Quand je remplis correctement ces champs.
 
 Alors j'arrive sur la page principale de l'application et je suis connecté.
 
@@ -36,9 +36,11 @@ Alors j'arrive sur la page principale de l'application et je suis connecté.
 
 Étant donné que j'arrive sur la page de connexion, je vois un formulaire de connexion avec un lien "Mot de passe oublié ?"
 
-Quand je clique dessus
+Quand je clique sur le lien
 
-Alors j'arrive sur un formulaire avec un champ pour rentrer son E-mail et je valide. Et je reçois un mail avec un lien sécurisé pour modifier mon mot de passe.
+Alors j'arrive sur un formulaire avec un champ pour rentrer son E-mail, je le valide.
+
+Et je reçois un mail avec un lien sécurisé pour modifier mon mot de passe.
 
 **5. En tant qu'utilisateur, je clique sur le lien pour modifier mon mot de passe :**
 
