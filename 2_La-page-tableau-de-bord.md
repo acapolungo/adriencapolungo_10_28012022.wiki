@@ -20,7 +20,7 @@ La page affichera :
 
 Alors la liste des tâches apparait dans la section "Mes tâches".
 
-Et je peux voir que la tache la plus urgente assignée est en haut.
+Et je peux voir que mes tâches triées par dates.
 
 **2. En tant qu’élève, je veux voir toutes les tâches à réaliser :**
 
