@@ -22,15 +22,7 @@ Alors la liste des tâches apparait dans la section "Mes tâches".
 
 Et je peux voir une liste de tâches triées par dates.
 
-**2. En tant qu’élève, je veux voir toutes les tâches à réaliser :**
-
-Étant donné que je suis sur la page principale.
-
-Quand je clique sur le bouton "Tâches" dans le menu gauche ou sur le bouton "Voir toutes mes tâches".
-
-Alors j'arrive sur la page "Mes tâches" je vois les tâches qu’il me reste à réaliser.
-
-**3. En tant qu'utilisateur, je peux voir toutes les tâches qui sont en cours de réalisation:**
+**2. En tant qu'utilisateur, je veux voir toutes les tâches qui sont en cours de réalisation :**
 
 Étant donné que je suis sur la page principale.
 
