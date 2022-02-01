@@ -54,4 +54,4 @@ Alors je suis de retour sur la page Calendrier, et l'événement apparait à la 
 
 Quand je clique sur l’icône poubelle d'un événement listé à droite.
 
-Alors j’ai une fenêtre de confirmation qui apparait et je confirme sa supression.
+Alors j’ai une fenêtre de confirmation qui apparait et je confirme sa suppression.
