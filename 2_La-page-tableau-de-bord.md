@@ -26,7 +26,7 @@ Et je peux voir une liste de tâches triées par dates.
 
 Étant donné que je suis sur la page principale.
 
-Quand je clique sur le bouton "Tâches" dans le menu gauche (sidebar) ou sur le bouton "Voir toutes mes tâches".
+Quand je clique sur le bouton "Tâches" dans le menu gauche ou sur le bouton "Voir toutes mes tâches".
 
 Alors j'arrive sur la page "Mes tâches" je vois les tâches qu’il me reste à réaliser.
 
@@ -34,21 +34,21 @@ Alors j'arrive sur la page "Mes tâches" je vois les tâches qu’il me reste à
 
 Étant donné que je suis sur la page principale.
 
-Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche (sidebar) sur le bouton "Tâches".
+Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche sur le bouton "Tâches".
 
 Alors j'arrive sur la page des Tâches à réaliser.
 
 **5. En tant qu’utilisateur je veux voir mes prochains évènements :**
 
-Étant sur la page principale, tableau de bord.
+Étant sur la page principale
 
-Alors mes prochains évènements apparaissent à droite de l'écran dans la section "Mes prochains évènements".
+Alors les évènements apparaissent dans la section "Mes prochains évènements".
 
-**6. En tant qu’utilisateur, je veux voir Tout mes prochains évènements :**
+**6. En tant qu’utilisateur, je veux voir Tout les évènements :**
 
-Étant sur la page principale, tableau de bord.
+Étant sur la page principale
 
-Quand je clique sur le bouton "Calendrier" dans menu gauche (sidebar) ou sur le bouton "Voir tout mes évènements" en dessous de la section utilisateur.
+Quand je clique sur le bouton "Calendrier" dans menu gauche ou sur le bouton "Voir tout mes évènements".
 
 Alors j'arrive sur la page Calendrier avec touts les événements listés.
 
