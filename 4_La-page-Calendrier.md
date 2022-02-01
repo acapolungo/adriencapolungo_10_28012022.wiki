@@ -44,7 +44,7 @@ Alors une modale s'ouvre avec un formulaire pour ajouter un événement avec un 
 
 Étant sur la modale création d'événement
 
-Quand je remplis les champs obligatoires du formulaire, j'ajoute les adresses mails / identifiants d’un Bénévole ou d’un étudiant à inviter dans le champ "Invitations" et je le valide.
+Quand je remplis les champs, j'ajoute les adresses mails / identifiants d’un Bénévole ou d’un étudiant à inviter et je valide.
 
 Alors je suis de retour sur la page Calendrier, et l'événement apparait à la date prévue sur le calendrier.
 
