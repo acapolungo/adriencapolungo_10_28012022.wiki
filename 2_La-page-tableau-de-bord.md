@@ -30,7 +30,7 @@ Quand je clique sur le bouton "Tâches" dans le menu gauche ou sur le bouton "Vo
 
 Alors j'arrive sur la page "Mes tâches" je vois les tâches qu’il me reste à réaliser.
 
-**4. En tant qu'utilisateur, je peux voir toutes les tâches qui sont en cours de réalisation:**
+**3. En tant qu'utilisateur, je peux voir toutes les tâches qui sont en cours de réalisation:**
 
 Étant donné que je suis sur la page principale.
 
@@ -38,13 +38,13 @@ Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche sur le bo
 
 Alors j'arrive sur la page des Tâches à réaliser.
 
-**5. En tant qu’utilisateur je veux voir mes prochains évènements :**
+**4. En tant qu’utilisateur je veux voir mes prochains évènements :**
 
 Étant sur la page principale
 
 Alors les évènements apparaissent dans la section "Mes prochains évènements".
 
-**6. En tant qu’utilisateur, je veux voir Tout les évènements :**
+**5. En tant qu’utilisateur, je veux voir Tout les évènements :**
 
 Étant sur la page principale
 
@@ -52,17 +52,17 @@ Quand je clique sur le bouton "Calendrier" dans menu gauche ou sur le bouton "Vo
 
 Alors j'arrive sur la page Calendrier avec touts les événements listés.
 
-**7. En tant qu’utilisateur je veux voir mes messages non lus :**
+**6. En tant qu’utilisateur je veux voir mes messages non lus :**
 
 Étant sur la page principale, tableau de bord.
 
 Alors mes messages non lus apparaissent dans la notifications avec l’icône mail avec son numéro.
 
-**8. En tant qu’utilisateur je veux voir tout mes messages :**
+**7. En tant qu’utilisateur je veux voir tout mes messages :**
 
 Étant sur la page principale, tableau de bord.
 
-je clique sur la notifications avec l’icône mail avec la notification ou dans menu gauche (sidebar) ou l’icône mail.
+je clique sur la notifications avec l’icône mail ou sur le menu gauche Messagerie.
 
 Alors je suis dirigé sur la page "Messagerie".
 
