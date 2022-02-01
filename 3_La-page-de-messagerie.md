@@ -41,7 +41,7 @@ Quand je remplis le champ «Tapez votre message» et que je clique sur l’icôn
 
 Alors le message est envoyé et il s'ajoute à l'historique des messages.
 
-Et je peux savoir si un message est lu par une petite icône validé en vert. 
+Et je peux savoir si un message est lu par un icône vert validation. 
 
 **4. En tant qu'utilisateur, j’accède au formulaire de contact**
 
@@ -57,7 +57,7 @@ alors une modale apparait avec un nouveau formulaire d’ajout.
 
 Quand je remplis les champs avec le bon identifiant de mon contact et que je valide.
 
-Alors mon contact est enregistré « de manière à voir le portrait du contact» selon le besoin de la cliente. A faire valider.
+Alors mon contact est enregistré « de manière à voir le portrait du contact».
 
 **6. En tant qu'utilisateur, je veux supprimer un contact :**
 
