@@ -27,5 +27,5 @@ Documentation :
 ### Maquette réalisée sur Figma :
 [Maquette du projet](https://www.figma.com/file/BjxFG9KC2XXp6HH26GoRf4/Learn%40home?node-id=0%3A1)
 
-### (Kanban) avec les prinpales tâches à réaliser.
+### (Kanban) avec les principale tâches à réaliser :
 [Kanban du projet](https://github.com/acapolungo/adriencapolungo_10_28012022/projects/1)
