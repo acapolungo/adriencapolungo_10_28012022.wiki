@@ -8,7 +8,7 @@ compte. Cette page doit intégrer :
 ## Diagrammes de cas d’usage :
 ![alt text](https://github.com/acapolungo/adriencapolungo_10_28012022/blob/main/images/1_connection.jpg)
 
-## user stories avec critère(s) d’acceptation :
+## User stories avec critère(s) d’acceptation :
 
 **1. En tant qu'utilisateur, je veux accéder au formulaire pour m’inscrire :**
 
