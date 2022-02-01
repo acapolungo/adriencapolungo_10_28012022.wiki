@@ -36,7 +36,7 @@ Alors j'arrive sur la page "Mes tâches" je vois les tâches qu’il me reste à
 
 Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche (sidebar) sur le bouton "Tâches".
 
-Alors j'arrive sur la page des Tâches à réaliser par l'élève.
+Alors j'arrive sur la page des Tâches à réaliser.
 
 **5. En tant qu’utilisateur je veux voir mes prochains évènements :**
 
