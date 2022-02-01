@@ -52,6 +52,6 @@ Alors je suis de retour sur la page Calendrier, et l'événement apparait à la 
 
 Étant sur la page Calendrier
 
-Quand je clique sur l’icône poubelle d'un événement listé à droite, j’ai une fenêtre de confirmation qui apparait, je la valide.
+Quand je clique sur l’icône poubelle d'un événement listé à droite.
 
-Alors je suis de retour sur le calendrier et l'événement a été effacé.
+Alors j’ai une fenêtre de confirmation qui apparait, et je peux l’effacer.
