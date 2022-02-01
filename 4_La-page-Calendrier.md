@@ -20,15 +20,15 @@ La page affichera :
 
 Alors tous mes évènements s'affichent dans le calendrier.
 
-Et je peux voir la liste à droite des rendez vous du mois.
+Et je peux voir la liste à droite des évènements du mois.
 
-**2. En tant qu'utilisateur, je veux voir des événements spécifiques :**
+**2. En tant qu'utilisateur, je veux voir des événements chaque mois:**
 
 Étant sur la page Calendrier
 
 Quand je clique sur les flèches suivant ou précédent à droite du calendrier.
 
-Alors je peux parcourir les mois et consulter mes rendez-vous. 
+Alors je peux parcourir les mois. 
 
 Et je peux consulter la liste à droite des rendez vous plus en détail à droite.
 
