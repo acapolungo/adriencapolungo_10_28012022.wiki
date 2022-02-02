@@ -16,10 +16,11 @@ La page affichera :
 
 **1. En tant qu’élève, je veux voir mes prochaines tâches à réaliser :**
 
-Étant sur la page principale.
+En tant qu'élève connecté à l'application, je suis sur la page talbeau de bord
 
-Alors la liste des tâches apparait dans la section "Mes tâches".
+Alors la liste des tâches apparait sous la section "Mes tâches".
 
+1. Je suis redirigé sur la page Tableau de bord
 Et je peux voir une liste de tâches triées par dates.
 
 **2. En tant qu'utilisateur, je veux voir toutes les tâches qui sont en cours de réalisation :**
