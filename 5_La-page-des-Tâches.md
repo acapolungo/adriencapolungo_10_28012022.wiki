@@ -11,17 +11,21 @@ pour un autre utilisateur.
 
 **1. En tant qu'utilisateur, je veux voir toutes les tâches :**
 
-Étant sur la page Mes tâches
+En tant qu'utilisateur connecté, je suis sur la page Mes Tâches
 
-Alors tous mes tâches s'affichent, avec le descriptif et la date.
+**Critère(s) d’acceptation :**
+1. Alors tous mes tâches s'affichent sous la forme d'une liste
+2. Et on peut voir le descriptif de la tâche et la date.
 
 **2. En tant qu'utilisateur, je veux ouvrir le formulaire de création de tâche :**
 
-Étant sur la page Mes tâches
+En tant qu'utilisateur connecté, je suis sur la page Mes Tâches
 
 Quand je clique sur le bouton «Ouvrir une tache»
 
-Alors une modale apparait avec le formulaire de création de la nouvelle tâche.
+**Critère(s) d’acceptation :**
+1. Alors une modale apparait avec le formulaire de création de la nouvelle tâche.
+2. Et on peut voir les champs de formulaire "nom", "date", "identifiant" et "consignes"
 
 **3. En tant qu’élève, je veux créer une tâche personnelle :**
 
@@ -29,7 +33,9 @@ Alors une modale apparait avec le formulaire de création de la nouvelle tâche.
 
 Quand je remplis le formulaire correctement, puis que je clique sur le bouton de validation
 
-Alors la fenêtre modale se ferme, et la nouvelle tâche apparait sous la section Mes tâches.
+**Critère(s) d’acceptation :**
+1. Alors la fenêtre modale se ferme
+2. Et la nouvelle tâche apparait sous la section Mes tâches.
 
 **4. En tant que bénévole, je veux créer une tâche pour des élèves :**
 
@@ -37,20 +43,22 @@ Alors la fenêtre modale se ferme, et la nouvelle tâche apparait sous la sectio
 
 Quand je remplis le formulaire correctement, nom date limite et l’identifiant du destinataire, je valide
 
-Alors la modale se ferme, et la nouvelle tâche apparait pour l’élève sous la section Mes tâches.
+**Critère(s) d’acceptation :**
+1. Alors la modale se ferme
+2. Et la nouvelle tâche apparait pour l’élève sous la section Mes tâches.
 
-**5. En tant que bénévole, je veux supprimer une tâche :**
+**5. En tant qu'élève, je veux supprimer une tâche personnelle :**
 
-Étant sur la page Mes tâches
+En tant qu'élève connecté, je suis sur la page Mes Tâches
 
-Quand je clique sur l’icône poubelle d'une tâche
+Quand je clique sur l’icône poubelle d'une tâche personnelle
 
 Alors je supprime cette tâche.
 
-**6. En tant qu'élève, je veux supprimer une tâche :**
+**6. En tant que Bénévole, je veux supprimer une tâche pour un élève:**
 
-Étant sur la page Mes tâches
+En tant que bénévole connecté, je suis sur la page Mes Tâches
 
-Quand je clique sur l’icône poubelle d'une tâche personnelle.
+Quand je clique sur l’icône poubelle d'une tâche d'un élève.
 
 Alors je supprime cette tâche.
