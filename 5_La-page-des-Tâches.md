@@ -53,7 +53,10 @@ En tant qu'élève connecté, je suis sur la page Mes Tâches
 
 Quand je clique sur l’icône poubelle d'une tâche personnelle
 
-Alors je supprime cette tâche.
+**Critère(s) d’acceptation :**
+1. Alors j’ai une fenêtre de confirmation qui apparait
+2. Et l’évènement personnel est supprimé de la liste du bénévole
+3. Et l’évènement de l'élève est supprimé de la liste de l'élève
 
 **6. En tant que Bénévole, je veux supprimer une tâche pour un élève:**
 
@@ -61,4 +64,7 @@ En tant que bénévole connecté, je suis sur la page Mes Tâches
 
 Quand je clique sur l’icône poubelle d'une tâche d'un élève.
 
-Alors je supprime cette tâche.
+**Critère(s) d’acceptation :**
+1. Alors j’ai une fenêtre de confirmation qui apparait
+2. Et l’évènement destiné à l'élève est supprimé de la liste du bénévole
+3. Et l’évènement destiné à l'élève est supprimé de la liste de l'élève
