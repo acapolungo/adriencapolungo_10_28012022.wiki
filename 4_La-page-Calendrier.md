@@ -14,31 +14,33 @@ La page affichera :
 
 ## user stories avec critère(s) d’acceptation :
 
-**1. En tant qu'utilisateur, je veux voir les événements du mois :**
+**1. En tant qu'utilisateur, je souhaite voir mes événements:**
 
-Étant sur la page Calendrier
+En tant qu'utilisateur connecté, je suis sur la page Calendrier
 
-Alors tous mes évènements s'affichent dans le calendrier.
+**Critère(s) d’acceptation :**
+1. Alors tous mes évènements s'affichent dans le calendrier sous une cartouche de couleur.
+2. Et je peux voir la liste des évènements du mois.
 
-Et je peux voir la liste à droite des évènements du mois.
+**2. En tant qu'utilisateur, je souhaite voir des événements pour chaque mois:**
 
-**2. En tant qu'utilisateur, je veux voir des événements chaque mois:**
-
-Étant sur la page Calendrier
+En tant qu'utilisateur connecté, je suis sur la page Calendrier
 
 Quand je clique sur les flèches suivant ou précédent à droite du calendrier.
 
-Alors je peux parcourir les mois. 
-
-Et je peux consulter la liste à droite des rendez vous plus en détail à droite.
+**Critère(s) d’acceptation :**
+1. Alors je peux parcourir les mois. 
+2. Et je peux consulter la liste détaillées de ces évènements.
 
 **4. En tant qu'utilisateur, je veux accéder à un événement :**
 
-Étant sur la page Calendrier
+En tant qu'utilisateur connecté, je suis sur la page Calendrier
 
 Quand je clique sur le bouton «Ajouter un événement»
 
-Alors une modale s'ouvre avec un formulaire pour ajouter un événement avec un bouton de validation.
+**Critère(s) d’acceptation :**
+1. Alors une modale s'ouvre avec un formulaire pour ajouter un événement
+2. Et le formulaire montre les champs "intitulé, dates du rendez vous" ainsi que "l'identifiant" du contact
 
 **5. En tant qu'utilisateur, je veux inviter un contact à un d’événement :**
 
@@ -48,10 +50,23 @@ Quand je remplis les champs, j'ajoute les adresses mails / identifiants d’un B
 
 Alors je suis de retour sur la page Calendrier, et l'événement apparait à la date prévue sur le calendrier.
 
-**6. En tant qu'utilisateur, je veux supprimer un évènement :**
+**6. En tant qu'élève, je veux supprimer un évènement personnel :**
 
-Étant sur la page Calendrier
+En tant qu'élève connecté, je suis sur la page Calendrier
 
-Quand je clique sur l’icône poubelle d'un événement listé à droite.
+Quand je clique sur l’icône poubelle d'un événement personnel.
 
-Alors j’ai une fenêtre de confirmation qui apparait et je confirme sa suppression.
+**Critère(s) d’acceptation :**
+1. Alors j’ai une fenêtre de confirmation qui apparait
+2. Et l’évènement personnel est supprimé de la liste
+
+**6. En tant que Bénévole, je veux supprimer un évènement que j'ai créer pour un élève:**
+
+En tant que Bénévole connecté, je suis sur la page Calendrier
+
+Quand je clique sur l’icône poubelle d'un événement créer pour l'élève
+
+**Critère(s) d’acceptation :**
+1. Alors j’ai une fenêtre de confirmation qui apparait
+2. Et l’évènement de l'élève est supprimé de la liste pour le bénévole
+3. Et l’évènement de l'élève est supprimé de la liste pour l'élève
