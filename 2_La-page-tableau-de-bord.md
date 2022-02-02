@@ -16,48 +16,59 @@ La page affichera :
 
 **1. En tant qu’élève, je veux voir mes prochaines tâches à réaliser :**
 
-En tant qu'élève connecté à l'application, je suis sur la page talbeau de bord
+En tant qu'élève connecté à l'application, je suis sur la page tableau de bord
 
-Alors la liste des tâches apparait sous la section "Mes tâches".
+**Critère(s) d’acceptation :**
+1. Alors la liste des tâches apparait sous la section "Mes tâches".
+2. Et je peux voir une liste de tâches triées par dates.
+2. Et ces taches sont en mode to-do List
 
-1. Je suis redirigé sur la page Tableau de bord
-Et je peux voir une liste de tâches triées par dates.
+**2. En tant qu'utilisateur, je souhaite voir toutes les tâches qui sont en cours de réalisation :**
 
-**2. En tant qu'utilisateur, je veux voir toutes les tâches qui sont en cours de réalisation :**
-
-Étant donné que je suis sur la page principale.
+En tant qu'utilisateur connecté à l'application, je suis sur la page principale.
 
 Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche sur le bouton "Tâches".
 
-Alors j'arrive sur la page des Tâches à réaliser.
+**Critère(s) d’acceptation :**
+1. Alors je suis redirigé sur la page des Tâches à réaliser
+2. Et on peut voir que le haut de la page se nomme "Mes tâches"
+3. Et je vois les tâches en cours et à réaliser.
 
-**4. En tant qu’utilisateur je veux voir mes prochains évènements :**
+**4. En tant qu’utilisateur je souhaite voir mes prochains évènements :**
 
-Étant sur la page principale
+En tant qu'utilisateur connecté à l'application, je suis sur la page principale.
 
-Alors les évènements apparaissent dans la section "Mes prochains évènements".
+**Critère(s) d’acceptation :**
+1. Alors les évènements apparaissent dans la section "Mes prochains évènements".
+2. Et je peux voir une liste des évènements triées par date
 
-**5. En tant qu’utilisateur, je veux voir Tout les évènements :**
+**5. En tant qu’utilisateur, je souhaite voir tout les évènements :**
 
-Étant sur la page principale
+En tant qu'utilisateur connecté à l'application, je suis sur la page principale.
 
 Quand je clique sur le bouton "Calendrier" dans menu gauche ou sur le bouton "Voir tout mes évènements".
 
-Alors j'arrive sur la page Calendrier avec tout mes événements.
+**Critère(s) d’acceptation :**
+1. Alors je suis redirigé sur la page Calendrier avec tout mes événements.
+2. Et on peut voir que le haut de la page de la page se nomme "Calendrier"
 
-**6. En tant qu’utilisateur je veux voir mes messages non lus :**
+**6. En tant qu’utilisateur je souhaite voir mes messages non lus :**
 
-Étant sur la page principale
+En tant qu'utilisateur connecté à l'application, je suis sur la page principale.
 
-Alors mes messages non lus apparaissent dans une notifications de mail avec la numérotation des messages non lus.
+**Critère(s) d’acceptation :**
+1. Alors mes messages non lus apparaissent dans une notifications de mail
+2. Et on a la numérotation des messages non lus.
 
-**7. En tant qu’utilisateur je peux voir tout mes messages :**
+**7. En tant qu’utilisateur je souhaite voir tout mes messages :**
 
-Étant sur la page principale
+En tant qu'utilisateur connecté à l'application, je suis sur la page principale.
 
-je clique sur la notifications mail ou sur le menu gauche Messagerie.
+Quand je clique sur la notifications mail ou sur le menu gauche "Messagerie".
 
-Alors je suis dirigé sur la page "Messagerie".
+**Critère(s) d’acceptation :**
+1. Alors je suis redirigé sur la page "Messagerie".
+2. Et on peut voir que le haut de la page de la page se nomme "Messagerie"
 
 
 
