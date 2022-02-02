@@ -16,7 +16,7 @@ compte. Cette page doit intégrer :
 
 Quand je clique sur "Créer son compte".
 
-**critère(s) d’acceptation :**
+**Critère(s) d’acceptation :**
 1. Alors j'arrive sur le formulaire d’enregistrement avec ses deux champs de recherche
 2. Et Je peux choisir si je suis un élève ou un enseignant bénévole.
 
@@ -26,7 +26,7 @@ Quand je clique sur "Créer son compte".
 
 Quand je clique sur le bouton "En tant qu'élève" ou "En tant que bénévole" et je remplis correctement les champs puis je valide.
 
-**critère(s) d’acceptation :**
+**Critère(s) d’acceptation :**
 1. Alors je vois sur mon écran que mon inscription a bien été prise en compte
 2. Et je reçois un mail me confirmant mon inscription sur la plateforme en tant qu'élève ou en Bénévole.
 
@@ -36,7 +36,7 @@ Quand je clique sur le bouton "En tant qu'élève" ou "En tant que bénévole" e
 
 Quand je remplis correctement ces champs.
 
-**critère(s) d’acceptation :**
+**Critère(s) d’acceptation :**
 1. Je suis redirigé sur la page Tableau de bord
 2. Et je suis connecté en haut on peut voir bonjour avec mon nom
 
@@ -46,7 +46,7 @@ Quand je remplis correctement ces champs.
 
 Quand je clique sur le lien
 
-**critère(s) d’acceptation :**
+**Critère(s) d’acceptation :**
 1. Alors je suis redirigé vers le formulaire avec un champ pour mon E-mail de récupération.
 2. Et je reçois un mail avec un lien sécurisé pour modifier mon mot de passe.
 
@@ -56,8 +56,7 @@ Quand je clique sur le lien
 
 Quand je remplis correctement les champs et que je valide.
 
-
-**critère(s) d’acceptation :**
+**Critère(s) d’acceptation :**
 1. Alors je vois sur sur l’écran que le changement de mot de passe a bien été pris en compte.
 2. Je suis redirigé sur la page de connexion
 
