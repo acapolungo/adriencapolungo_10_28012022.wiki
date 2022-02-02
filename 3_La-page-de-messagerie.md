@@ -17,48 +17,59 @@ Ci-dessous une esquisse des attentes de Learn@Home pour cette page. D’autres
 
 **1. En tant qu'utilisateur, je veux voir la liste de mes contacts :**
 
-Étant sur la page de messagerie
+En tant qu'utilisateur connecté, je suis sur la page de Messagerie
 
-Alors tous mes contacts s'affichent en liste sous Chats récents.
-
-Et je peux voir la photos du contact à coté des messages.
+**Critère(s) d’acceptation :**
+1. Alors tous mes contacts s'affichent en liste sous Chats récents.
+2. Et je peux voir les derniers message que j'ai envoyé
+3. On peux également voir la photo du contact à coté des messages.
 
 **2. En tant qu'utilisateur, je veux accéder à une conversation :**
 
-Étant sur la page de messagerie
+En tant qu'utilisateur connecté, je suis sur la page de Messagerie
 
 Quand je clique sur un contact
 
-Alors on peut voir l'historique des messages et un horodatage apparait au dessus.
+**Critère(s) d’acceptation :**
+1. Alors on peut voir l'historique des messages
+2. Et un horodatage apparait au dessus de chaque message
 
-**3. En tant qu'utilisateur, je veux envoyer un message :**
+**3. En tant qu'utilisateur, je veux envoyer un message à un contact:**
 
 Étant sur une conversation
 
 Quand je remplis le champ «Tapez votre message» et que je valide par l’icône fléché.
 
-Alors le message est envoyé et je peux savoir si le message est lu par un icône vert à sa droite. 
+**Critère(s) d’acceptation :**
+1. Alors le message est envoyé à mon contact
+2. Et je peux savoir si le message est bien lu par un icône vert à droite. 
 
-**4. En tant qu'utilisateur, j’accède au formulaire de contact**
+**4. En tant qu'utilisateur, j’accède au formulaire de contact pour ajouter on contact**
 
-Étant sur la page de messagerie
+En tant qu'utilisateur connecté, je suis sur la page de Messagerie
 
 Quand je clique sur le bouton «Ajouter un contact».
 
-alors une modale apparait avec un nouveau formulaire d’ajout.
+**Critère(s) d’acceptation :**
+1. Alors une modale apparait avec un nouveau formulaire d’ajout.
+2. Et elle affiche les champs de formulaires "Identifiant" et "Message". 
 
 **5. En tant qu'utilisateur, je veux ajouter un contact :**
 
-Étant sur la page de formulaire de contact
+Étant sur le formulaire d'ajout de contact
 
 Quand je remplis les champs avec le bon identifiant de mon contact et que je valide.
 
-Alors mon contact est enregistré « de manière à voir le portrait du contact».
+**Critère(s) d’acceptation :**
+1. Alors mon contact est enregistré
+2. Et on peut voir le portrait du contact s'afficher
 
 **6. En tant qu'utilisateur, je veux supprimer un contact :**
 
-Étant sur la page de messagerie.
+En tant qu'utilisateur connecté, je suis sur la page de Messagerie
 
-Quand je clique sur le bouton «croix» sous le portrait.
+Quand je clique sur le bouton «croix» sous le portrait du contact.
 
-Alors un contact et son portrait est supprimé de la liste des contacts.
+**Critère(s) d’acceptation :**
+1. Alors le contact est supprimé de la liste des contacts
+2. Et son portrait n'apparait plus sur la page
