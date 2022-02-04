@@ -16,7 +16,7 @@ La page affichera :
 
 **1. En tant qu’élève, je veux voir mes prochaines tâches à réaliser :**
 
-En tant qu'élève connecté à l'application, je suis sur la page tableau de bord
+Étant donné que je suis connecté à l'application, sur la page tableau de bord
 
 **Critère(s) d’acceptation :**
 1. Alors la liste des tâches apparait sous la section "Mes tâches".
