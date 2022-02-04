@@ -32,7 +32,7 @@ Quand je clique sur les flèches suivant ou précédent à droite du calendrier.
 1. Alors je peux parcourir les mois. 
 2. Et je peux consulter la liste détaillées de ces évènements.
 
-**3. En tant qu'élève / ou Bénévole, je souhaite accéder au calendrier afin de l'ajouter**
+**3. En tant qu'élève / ou Bénévole, je souhaite accéder au calendrier afin d'ajouter un évènement**
 
 Étant donné que je suis connecté sur la page Calendrier
 
