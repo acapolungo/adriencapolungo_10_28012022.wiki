@@ -25,7 +25,7 @@ En tant qu'élève connecté à l'application, je suis sur la page tableau de bo
 
 **2. En tant qu'élève / ou Bénévole, je veux voir toutes les tâches afin de voir celles en cours de réalisation :**
 
-En tant qu'élève / ou Bénévole connecté à l'application, je suis sur la page principale.
+Étant donné que je suis connecté à l'application, sur la page principale.
 
 Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche sur le bouton "Tâches".
 
@@ -36,7 +36,7 @@ Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche sur le bo
 
 **4. En tant qu'élève / ou Bénévole je veux voir mes prochains évènements :**
 
-En tant qu'utilisateur connecté à l'application, je suis sur la page principale.
+Étant donné que je suis connecté à l'application, sur la page principale.
 
 **Critère(s) d’acceptation :**
 1. Alors les évènements apparaissent dans la section "Mes prochains évènements".
@@ -44,7 +44,7 @@ En tant qu'utilisateur connecté à l'application, je suis sur la page principal
 
 **5. En tant qu'élève / ou Bénévole, je veux voir tout les évènements :**
 
-En tant qu'élève / ou Bénévole je suis connecté à l'application, sur la page principale.
+Étant donné que je suis je suis connecté à l'application, sur la page principale.
 
 Quand je clique sur le bouton "Calendrier" dans menu gauche ou sur le bouton "Voir tout mes évènements".
 
@@ -54,7 +54,7 @@ Quand je clique sur le bouton "Calendrier" dans menu gauche ou sur le bouton "Vo
 
 **6. En tant qu'élève / ou Bénévole je veux voir mes messages non lus :**
 
-En tant qu'élève / ou Bénévole connecté à l'application, sur la page principale.
+Étant donné que je suis connecté à l'application, sur la page principale.
 
 **Critère(s) d’acceptation :**
 1. Alors mes messages non lus apparaissent dans une notifications de mail
@@ -62,7 +62,7 @@ En tant qu'élève / ou Bénévole connecté à l'application, sur la page princ
 
 **7. En tant qu'élève / ou Bénévole je souhaite voir tout mes messages :**
 
-En tant qu'élève / ou Bénévole je suis connecté à l'application, sur la page principale.
+Étant donné que je suis je suis connecté à l'application, sur la page principale.
 
 Quand je clique sur la notifications mail ou sur le menu gauche "Messagerie".
 
