@@ -60,7 +60,7 @@ Quand je clique sur l’icône poubelle d'un événement personnel.
 1. Alors j’ai une fenêtre de confirmation qui apparait
 2. Et l’évènement personnel est supprimé de la liste
 
-**6. En tant que Bénévole, je souhaite supprimer un évènement que j'ai créer pour un élève:**
+**7. En tant que Bénévole, je souhaite supprimer un évènement que j'ai créer pour un élève:**
 
 En tant que Bénévole connecté, je suis sur la page Calendrier
 
