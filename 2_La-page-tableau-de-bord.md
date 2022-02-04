@@ -34,7 +34,7 @@ Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche sur le bo
 2. Et on peut voir que le haut de la page se nomme "Mes tâches"
 3. Et je vois les tâches en cours et à réaliser.
 
-**4. En tant qu'élève / ou Bénévole je veux voir mes prochains évènements :**
+**3. En tant qu'élève / ou Bénévole je veux voir mes prochains évènements :**
 
 Étant donné que je suis connecté à l'application, sur la page principale.
 
@@ -42,7 +42,7 @@ Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche sur le bo
 1. Alors les évènements apparaissent dans la section "Mes prochains évènements".
 2. Et je peux voir une liste des évènements triées par date
 
-**5. En tant qu'élève / ou Bénévole, je veux voir tout les évènements :**
+**4. En tant qu'élève / ou Bénévole, je veux voir tout les évènements :**
 
 Étant donné que je suis je suis connecté à l'application sur la page principale.
 
@@ -52,7 +52,7 @@ Quand je clique sur le bouton "Calendrier" dans menu gauche ou sur le bouton "Vo
 1. Alors je suis redirigé sur la page Calendrier avec tout mes événements.
 2. Et on peut voir que le haut de la page de la page se nomme "Calendrier"
 
-**6. En tant qu'élève / ou Bénévole je veux voir mes messages non lus :**
+**5. En tant qu'élève / ou Bénévole je veux voir mes messages non lus :**
 
 Étant donné que je suis connecté à l'application sur la page principale.
 
@@ -60,7 +60,7 @@ Quand je clique sur le bouton "Calendrier" dans menu gauche ou sur le bouton "Vo
 1. Alors mes messages non lus apparaissent dans une notifications de mail
 2. Et on a la numérotation des messages non lus.
 
-**7. En tant qu'élève / ou Bénévole je souhaite voir tout mes messages :**
+**6. En tant qu'élève / ou Bénévole je souhaite voir tout mes messages :**
 
 Étant donné que je suis je suis connecté à l'application sur la page principale.
 
