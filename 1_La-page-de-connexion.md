@@ -20,7 +20,7 @@ Quand je clique sur "Créer son compte".
 1. Alors j'arrive sur le formulaire d’enregistrement avec ses deux champs de recherche
 2. Et Je peux choisir si je suis un élève ou un enseignant bénévole.
 
-**2. En tant qu'élève / ou Bénévole,  je veux m'inscrire afin d'accéder au site :**
+**2. En tant qu'élève / ou Bénévole, je veux me connecter afin d'accéder au site :**
 
 Étant donné que je suis sur le formulaire d’enregistrement.
 
@@ -30,7 +30,7 @@ Quand je clique sur le bouton "En tant qu'élève" ou "En tant que bénévole" e
 1. Alors je vois sur mon écran quel' inscription a bien été prise en compte
 2. Et je reçois un mail confirmant mon inscription sur la plateforme en tant qu'élève ou en Bénévole.
 
-**3. En tant qu'élève / ou Bénévole, je veux me connecter afin d'accéder au site :**
+**3. En tant qu'élève / ou Bénévole, je veux m'inscrire afin d'être enregistré :**
 
 Étant donné que j'arrive sur la page de connexion, je vois un formulaire de connexion avec deux boutons, "Se connecter" et "Créer son compte"
 
