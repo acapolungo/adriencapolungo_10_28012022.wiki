@@ -32,7 +32,7 @@ Quand je clique sur les flèches suivant ou précédent à droite du calendrier.
 1. Alors je peux parcourir les mois. 
 2. Et je peux consulter la liste détaillées de ces évènements.
 
-**4. En tant qu'élève / ou Bénévole, je souhaite accéder au calendrier afin de l'ajouter**
+**3. En tant qu'élève / ou Bénévole, je souhaite accéder au calendrier afin de l'ajouter**
 
 Étant donné que je suis connecté sur la page Calendrier
 
@@ -42,7 +42,7 @@ Quand je clique sur le bouton «Ajouter un événement»
 1. Alors une modale s'ouvre avec un formulaire pour ajouter un événement
 2. Et le formulaire montre les champs "intitulé, dates du rendez vous" ainsi que "l'identifiant" du contact
 
-**5. En tant qu'élève / ou Bénévole, je veux inviter un contact afin de l'ajouter à ma liste**
+**4. En tant qu'élève / ou Bénévole, je veux inviter un contact afin de l'ajouter à ma liste**
 
 Étant donné que je suis sur la modale création d'événement
 
@@ -50,7 +50,7 @@ Quand je remplis les champs, j'ajoute les adresses mails / identifiants d’un B
 
 Alors je suis de retour sur la page Calendrier, et l'événement apparait à la date prévue sur le calendrier.
 
-**6. En tant qu'élève, je souhaite supprimer un évènement personnel :**
+**5. En tant qu'élève, je souhaite supprimer un évènement personnel :**
 
 Étant donné que je suis connecté sur la page Calendrier
 
@@ -60,7 +60,7 @@ Quand je clique sur l’icône poubelle d'un événement personnel.
 1. Alors j’ai une fenêtre de confirmation qui apparait
 2. Et l’évènement personnel est supprimé de la liste
 
-**7. En tant que Bénévole, je souhaite supprimer un évènement que j'ai créer pour un élève:**
+**6. En tant que Bénévole, je souhaite supprimer un évènement que j'ai créer pour un élève:**
 
 Étant donné que je suis connecté sur la page Calendrier
 
