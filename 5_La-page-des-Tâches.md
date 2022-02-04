@@ -17,7 +17,7 @@ pour un autre utilisateur.
 1. Alors tous mes tâches s'affichent sous la forme d'une liste
 2. Et on peut voir le descriptif de la tâche et la date.
 
-**2. En tant qu'utilisateur, je veux ouvrir le formulaire de création de tâche :**
+**2. En tant qu'élève / ou Bénévole, je veux ouvrir le formulaire de création de tâche :**
 
 Étant donné que je suis connecté, je suis sur la page Mes Tâches
 
