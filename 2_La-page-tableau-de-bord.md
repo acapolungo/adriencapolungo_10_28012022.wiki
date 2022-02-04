@@ -25,7 +25,7 @@ En tant qu'élève connecté à l'application, je suis sur la page tableau de bo
 
 **2. En tant qu'élève / ou Bénévole, je veux voir toutes les tâches afin de voir celles en cours de réalisation :**
 
-En tant qu'utilisateur connecté à l'application, je suis sur la page principale.
+En tant qu'élève / ou Bénévole connecté à l'application, je suis sur la page principale.
 
 Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche sur le bouton "Tâches".
 
