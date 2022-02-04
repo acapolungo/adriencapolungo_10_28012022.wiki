@@ -48,7 +48,7 @@ Quand je clique sur le bouton «Ajouter un événement»
 
 Quand je remplis les champs, j'ajoute les adresses mails / identifiants d’un Bénévole ou d’un étudiant à inviter et je valide.
 
-Alors je suis de retour sur la page Calendrier, et l'événement apparait à la date prévue sur le calendrier.
+Alors je suis de retour sur la page Calendrier, et le contact apparait bien sur la page.
 
 **5. En tant qu'élève, je souhaite supprimer un évènement personnel :**
 
