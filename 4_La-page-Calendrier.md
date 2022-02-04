@@ -24,7 +24,7 @@ La page affichera :
 
 **2. En tant qu'élève / ou Bénévole, je souhaite voir des événements pour chaque mois:**
 
-En tant qu'utilisateur connecté, je suis sur la page Calendrier
+Étant donné que je suis connecté sur la page Calendrier
 
 Quand je clique sur les flèches suivant ou précédent à droite du calendrier.
 
