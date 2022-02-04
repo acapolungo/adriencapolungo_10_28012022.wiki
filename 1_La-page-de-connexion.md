@@ -10,7 +10,7 @@ compte. Cette page doit intégrer :
 
 ## User stories avec critère(s) d’acceptation :
 
-**1. En tant qu'utilisateur, je souhaite accéder au formulaire afin de m’inscrire :**
+**1. En tant qu'élève / ou Bénévole, je veux accéder au formulaire afin de m’inscrire :**
 
 Étant donné que j'arrive sur la page de connexion, je vois un formulaire avec deux boutons "Se connecter" et "Créer son compte".
 
@@ -20,7 +20,7 @@ Quand je clique sur "Créer son compte".
 1. Alors j'arrive sur le formulaire d’enregistrement avec ses deux champs de recherche
 2. Et Je peux choisir si je suis un élève ou un enseignant bénévole.
 
-**2. En tant qu'utilisateur,  je souhaite m'inscrire pour accéder au site :**
+**2. En tant qu'élève / ou Bénévole,  je veux m'inscrire afin d'accéder au site :**
 
 Étant donné que je suis sur le formulaire d’enregistrement.
 
@@ -30,7 +30,7 @@ Quand je clique sur le bouton "En tant qu'élève" ou "En tant que bénévole" e
 1. Alors je vois sur mon écran quel' inscription a bien été prise en compte
 2. Et je reçois un mail confirmant mon inscription sur la plateforme en tant qu'élève ou en Bénévole.
 
-**3. En tant que qu'utilisateur, je veux me connecter pour accéder au site :**
+**3. En tant qu'élève / ou Bénévole, je veux me connecter afin d'accéder au site :**
 
 Étant donné que j'arrive sur la page de connexion, je vois un formulaire de connexion avec deux boutons, "Se connecter" et "Créer son compte"
 
@@ -40,7 +40,7 @@ Quand je remplis correctement ces champs.
 1. Je suis redirigé sur la page Tableau de bord
 2. Et je suis connecté en haut on peut voir bonjour avec mon nom
 
-**4. En tant qu'utilisateur, je souhaite accéder au formulaire de récupération pour changer mon mot de passe :**
+**4. En tant qu'élève / ou Bénévole, je veux accéder au formulaire de récupération afin de changer mon mot de passe :**
 
 Étant donné que j'arrive sur la page de connexion, je vois un formulaire de connexion avec un lien "Mot de passe oublié ?"
 
@@ -50,7 +50,7 @@ Quand je clique sur le lien
 1. Alors je suis redirigé vers le formulaire avec un champ pour mon E-mail de récupération.
 2. Et je reçois un mail avec un lien sécurisé pour modifier mon mot de passe.
 
-**5. En tant qu'utilisateur, je souhaite modifier mon mot de passe pour accéder à l'application**
+**5. En tant qu'élève / ou Bénévole, je veux modifier mon mot de passe afin d'accéder à l'application**
 
 Étant donné que j'ai cliqué sur le mail, je suis arrivé devant un champs de formulaire «Changer le mot de passe", "Confirmer le mot de passe".
 
