@@ -20,7 +20,7 @@ Quand je clique sur "Créer son compte".
 1. Alors j'arrive sur le formulaire d’enregistrement avec ses deux champs de recherche
 2. Et Je peux choisir si je suis un élève ou un enseignant bénévole.
 
-**2. En tant qu'élève / ou Bénévole, je veux m’inscrire d'être enregistré :**
+**2. En tant qu'élève / ou Bénévole, je veux m’inscrire afin d'être enregistré :**
 
 Étant donné que je suis sur le formulaire d’enregistrement.
 
