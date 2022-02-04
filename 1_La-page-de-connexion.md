@@ -27,8 +27,8 @@ Quand je clique sur "Créer son compte".
 Quand je clique sur le bouton "En tant qu'élève" ou "En tant que bénévole" et je remplis correctement les champs puis je valide.
 
 **Critère(s) d’acceptation :**
-1. Alors je vois sur mon écran que mon inscription a bien été prise en compte
-2. Et je reçois un mail me confirmant mon inscription sur la plateforme en tant qu'élève ou en Bénévole.
+1. Alors je vois sur mon écran quel' inscription a bien été prise en compte
+2. Et je reçois un mail confirmant mon inscription sur la plateforme en tant qu'élève ou en Bénévole.
 
 **3. En tant que qu'utilisateur, je veux me connecter pour accéder au site :**
 
