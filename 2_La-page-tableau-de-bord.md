@@ -16,7 +16,7 @@ La page affichera :
 
 **1. En tant qu’élève, je veux voir mes prochaines tâches à réaliser :**
 
-Étant donné que je suis connecté à l'application, sur la page tableau de bord
+Étant donné que je suis connecté à l'application sur la page tableau de bord
 
 **Critère(s) d’acceptation :**
 1. Alors la liste des tâches apparait sous la section "Mes tâches".
@@ -25,7 +25,7 @@ La page affichera :
 
 **2. En tant qu'élève / ou Bénévole, je veux voir toutes les tâches afin de voir celles en cours de réalisation :**
 
-Étant donné que je suis connecté à l'application, sur la page principale.
+Étant donné que je suis connecté à l'application sur la page principale.
 
 Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche sur le bouton "Tâches".
 
@@ -44,7 +44,7 @@ Quand je clique sur le lien «Toutes mes tâches» ou dans menu gauche sur le bo
 
 **5. En tant qu'élève / ou Bénévole, je veux voir tout les évènements :**
 
-Étant donné que je suis je suis connecté à l'application, sur la page principale.
+Étant donné que je suis je suis connecté à l'application sur la page principale.
 
 Quand je clique sur le bouton "Calendrier" dans menu gauche ou sur le bouton "Voir tout mes évènements".
 
@@ -54,7 +54,7 @@ Quand je clique sur le bouton "Calendrier" dans menu gauche ou sur le bouton "Vo
 
 **6. En tant qu'élève / ou Bénévole je veux voir mes messages non lus :**
 
-Étant donné que je suis connecté à l'application, sur la page principale.
+Étant donné que je suis connecté à l'application sur la page principale.
 
 **Critère(s) d’acceptation :**
 1. Alors mes messages non lus apparaissent dans une notifications de mail
@@ -62,7 +62,7 @@ Quand je clique sur le bouton "Calendrier" dans menu gauche ou sur le bouton "Vo
 
 **7. En tant qu'élève / ou Bénévole je souhaite voir tout mes messages :**
 
-Étant donné que je suis je suis connecté à l'application, sur la page principale.
+Étant donné que je suis je suis connecté à l'application sur la page principale.
 
 Quand je clique sur la notifications mail ou sur le menu gauche "Messagerie".
 
