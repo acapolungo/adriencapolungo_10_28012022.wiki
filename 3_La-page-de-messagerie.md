@@ -15,18 +15,18 @@ Ci-dessous une esquisse des attentes de Learn@Home pour cette page. D’autres
 
 ## User stories avec critère(s) d’acceptation :
 
-**1. En tant qu'utilisateur, je veux voir la liste de mes contacts :**
+**1. En tant qu'élève / ou Bénévole, je veux voir la liste de mes contacts :**
 
-En tant qu'utilisateur connecté, je suis sur la page de Messagerie
+Étant donné que je suis connecté sur la page de Messagerie
 
 **Critère(s) d’acceptation :**
 1. Alors tous mes contacts s'affichent en liste sous Chats récents.
 2. Et je peux voir les derniers message que j'ai envoyé
 3. On peux également voir la photo du contact à coté des messages.
 
-**2. En tant qu'utilisateur, je veux accéder à une conversation :**
+**2. En tant qu'élève / ou Bénévole je veux accéder à une conversation :**
 
-En tant qu'utilisateur connecté, je suis sur la page de Messagerie
+Étant donné que je suis connecté sur la page de Messagerie
 
 Quand je clique sur un contact
 
@@ -34,9 +34,9 @@ Quand je clique sur un contact
 1. Alors on peut voir l'historique des messages
 2. Et un horodatage apparait au dessus de chaque message
 
-**3. En tant qu'utilisateur, je veux envoyer un message à un contact:**
+**3. En tant qu'élève / ou Bénévole, je veux envoyer un message à un contact:**
 
-Étant sur une conversation
+Étant donné que je suis sur une conversation
 
 Quand je remplis le champ «Tapez votre message» et que je valide par l’icône fléché.
 
@@ -44,9 +44,9 @@ Quand je remplis le champ «Tapez votre message» et que je valide par l’icôn
 1. Alors le message est envoyé à mon contact
 2. Et je peux savoir si le message est bien lu par un icône vert à droite. 
 
-**4. En tant qu'utilisateur, j’accède au formulaire de contact pour ajouter on contact**
+**4. En tant qu'élève / ou Bénévole, j’accède au formulaire de contact pour ajouter on contact**
 
-En tant qu'utilisateur connecté, je suis sur la page de Messagerie
+Étant donné que je suis connecté, je suis sur la page de Messagerie
 
 Quand je clique sur le bouton «Ajouter un contact».
 
@@ -54,9 +54,9 @@ Quand je clique sur le bouton «Ajouter un contact».
 1. Alors une modale apparait avec un nouveau formulaire d’ajout.
 2. Et elle affiche les champs de formulaires "Identifiant" et "Message". 
 
-**5. En tant qu'utilisateur, je veux ajouter un contact :**
+**5. En tant qu'élève / ou Bénévole, je veux ajouter un contact :**
 
-Étant sur le formulaire d'ajout de contact
+Étant donné que je suis sur le formulaire d'ajout de contact
 
 Quand je remplis les champs avec le bon identifiant de mon contact et que je valide.
 
@@ -64,9 +64,9 @@ Quand je remplis les champs avec le bon identifiant de mon contact et que je val
 1. Alors mon contact est enregistré
 2. Et on peut voir le portrait du contact s'afficher
 
-**6. En tant qu'utilisateur, je veux supprimer un contact :**
+**6. En tant qu'élève / ou Bénévole, je veux supprimer un contact :**
 
-En tant qu'utilisateur connecté, je suis sur la page de Messagerie
+Étant donné que je suis connecté sur la page de Messagerie
 
 Quand je clique sur le bouton «croix» sous le portrait du contact.
 
